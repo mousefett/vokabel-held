@@ -1,0 +1,2 @@
+# Oeffentliche Version: nur Demo-Liste. Eigene Vokabeln ueber Einstellungen - Importieren.
+demo_englisch.md
